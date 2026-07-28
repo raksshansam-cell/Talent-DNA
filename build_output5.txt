@@ -1,0 +1,31 @@
+
+> build
+> vite build
+
+[@lovable.dev/vite-tanstack-config] No Lovable context detected — skipping nitro deploy plugin. Pass `nitro: true` (or `nitro: { ... }`) to force-enable.
+[@lovable.dev/vite-tanstack-config] No Lovable context detected — skipping nitro deploy plugin. Pass `nitro: true` (or `nitro: { ... }`) to force-enable.
+[@lovable.dev/vite-tanstack-config] No Lovable context detected — skipping nitro deploy plugin. Pass `nitro: true` (or `nitro: { ... }`) to force-enable.
+[36mvite v7.3.5 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32m✓[39m 2586 modules transformed.
+[31m✗[39m Build failed in 5.47s
+[31merror during build:
+[31msrc/start.ts (2:9): "router" is not exported by "src/router.tsx", imported by "src/start.ts".[31m
+file: [36mC:/Users/Samraksshan/OneDrive/Desktop/Talent/src/start.ts:2:9[31m
+[33m
+1: import { createStart, createMiddleware } from "@tanstack/react-start";
+2: import { router } from "./router";
+            ^
+3: 
+4: import { renderErrorPage } from "./lib/error-page";
+[31m
+    at getRollupError (file:///C:/Users/Samraksshan/OneDrive/Desktop/Talent/node_modules/rollup/dist/es/shared/parseAst.js:317:41)
+    at error (file:///C:/Users/Samraksshan/OneDrive/Desktop/Talent/node_modules/rollup/dist/es/shared/parseAst.js:313:42)
+    at Module.error (file:///C:/Users/Samraksshan/OneDrive/Desktop/Talent/node_modules/rollup/dist/es/shared/node-entry.js:17391:16)
+    at Module.traceVariable (file:///C:/Users/Samraksshan/OneDrive/Desktop/Talent/node_modules/rollup/dist/es/shared/node-entry.js:17824:29)
+    at ModuleScope.findVariable (file:///C:/Users/Samraksshan/OneDrive/Desktop/Talent/node_modules/rollup/dist/es/shared/node-entry.js:15414:39)
+    at ReturnValueScope.findVariable (file:///C:/Users/Samraksshan/OneDrive/Desktop/Talent/node_modules/rollup/dist/es/shared/node-entry.js:5682:38)
+    at FunctionBodyScope.findVariable (file:///C:/Users/Samraksshan/OneDrive/Desktop/Talent/node_modules/rollup/dist/es/shared/node-entry.js:5682:38)
+    at Identifier.bind (file:///C:/Users/Samraksshan/OneDrive/Desktop/Talent/node_modules/rollup/dist/es/shared/node-entry.js:5449:40)
+    at Property.bind (file:///C:/Users/Samraksshan/OneDrive/Desktop/Talent/node_modules/rollup/dist/es/shared/node-entry.js:2831:23)
+    at ObjectExpression.bind (file:///C:/Users/Samraksshan/OneDrive/Desktop/Talent/node_modules/rollup/dist/es/shared/node-entry.js:2827:28)[39m

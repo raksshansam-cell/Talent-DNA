@@ -1,0 +1,16 @@
+
+> build
+> vite build
+
+[@lovable.dev/vite-tanstack-config] No Lovable context detected — skipping nitro deploy plugin. Pass `nitro: true` (or `nitro: { ... }`) to force-enable.
+[@lovable.dev/vite-tanstack-config] No Lovable context detected — skipping nitro deploy plugin. Pass `nitro: true` (or `nitro: { ... }`) to force-enable.
+[@lovable.dev/vite-tanstack-config] No Lovable context detected — skipping nitro deploy plugin. Pass `nitro: true` (or `nitro: { ... }`) to force-enable.
+[36mvite v7.3.5 [32mbuilding client environment for production...[36m[39m
+transforming...
+[32m✓[39m 141 modules transformed.
+[31m✗[39m Build failed in 1.19s
+[31merror during build:
+[31m[vite:css] [lightningcss] ENOENT: no such file or directory, open 'C:\Users\Samraksshan\OneDrive\Desktop\Talent\https:\fonts.googleapis.com\css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap'[31m
+file: [36mC:/Users/Samraksshan/OneDrive/Desktop/Talent/src/styles.css:2:0[31m
+    at Object.readFileSync (node:fs:439:20)
+    at read (file:///C:/Users/Samraksshan/OneDrive/Desktop/Talent/node_modules/vite/dist/node/chunks/config.js:30988:22)[39m
